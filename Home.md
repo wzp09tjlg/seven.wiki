@@ -2,7 +2,7 @@ Welcome to the seven wiki!
 ## 本demo是介绍花生重构 使用的基本框架
  ### 1.MVP
  ### 2.retorfit2.0 + rxjava2.0
-     3.花生故事-关注页 使用MVP + retorfit2.0 + RxJava2.0的实现
+ ### 3.花生故事-关注页 使用MVP + retorfit2.0 + RxJava2.0的实现
 
 ### 1.MVP
     基类：
