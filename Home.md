@@ -26,7 +26,7 @@ Welcome to the seven wiki!
         --B ViewDataBinding
         --P BasePresenter 
   
-   2.网络框架
+   ### 2.网络框架
      AppClient
         -- retorfit():retorfit; 静态的retorfit对象
      ApiStores
@@ -34,7 +34,7 @@ Welcome to the seven wiki!
      ApiCallback
         --对RxJava2.0返回数据的封装接口
      
-    3.花生故事 关注页
+  ###   3.花生故事 关注页
       FavoriteRecFragment:
         -- ViewWrapper的创建
         -- Presenter 获取数据
